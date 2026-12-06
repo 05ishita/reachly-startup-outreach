@@ -17,7 +17,7 @@ app.use(cors({ origin: process.env.CLIENT_ORIGIN?.split(',') || true }));
 app.use(express.json({ limit: '2mb' }));
 app.use('/uploads', express.static(path.join(dataDir, 'uploads')));
 
-const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
+const read = (p) => JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, ''));
 const writeDb = (db) => fs.writeFileSync(dbPath, JSON.stringify(db, null, 2));
 const safeText = (value, max=5000) => String(value ?? '').trim().slice(0,max);
 const scoreStartup = (startup, profile) => {
