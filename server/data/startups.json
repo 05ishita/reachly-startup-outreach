@@ -1,0 +1,344 @@
+[
+  {
+    "id": "s01",
+    "name": "Razorpay",
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "website": "https://razorpay.com",
+    "source": "Official company website",
+    "why": "Builds payment infrastructure and developer-facing financial products.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Fintech",
+      "APIs",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "s02",
+    "name": "Zerodha",
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Established",
+    "website": "https://zerodha.com",
+    "source": "Official company website",
+    "why": "Technology-led financial services with a strong product and engineering culture.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Fintech",
+      "Product",
+      "Technology"
+    ]
+  },
+  {
+    "id": "s03",
+    "name": "Zepto",
+    "sector": "Commerce",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "website": "https://www.zeptonow.com",
+    "source": "Official company website",
+    "why": "High-scale consumer commerce with demanding logistics and product systems.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Consumer",
+      "Operations",
+      "Technology"
+    ]
+  },
+  {
+    "id": "s04",
+    "name": "Meesho",
+    "sector": "Commerce",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "website": "https://www.meesho.com",
+    "source": "Official company website",
+    "why": "Large-scale marketplace solving discovery, trust and commerce workflows.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Marketplace",
+      "Consumer",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "s05",
+    "name": "Groww",
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "website": "https://groww.in",
+    "source": "Official company website",
+    "why": "Consumer investing platform where reliability and approachable UX matter.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Fintech",
+      "Consumer",
+      "Product"
+    ]
+  },
+  {
+    "id": "s06",
+    "name": "Postman",
+    "sector": "Developer tools",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "website": "https://www.postman.com",
+    "source": "Official company website",
+    "why": "Developer platform closely aligned with API and full-stack engineering interests.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Developer tools",
+      "APIs",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "s07",
+    "name": "Freshworks",
+    "sector": "SaaS",
+    "city": "Chennai",
+    "stage": "Public",
+    "website": "https://www.freshworks.com",
+    "source": "Official company website",
+    "why": "Builds customer and employee software with broad SaaS engineering challenges.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "SaaS",
+      "B2B",
+      "AI"
+    ]
+  },
+  {
+    "id": "s08",
+    "name": "BrowserStack",
+    "sector": "Developer tools",
+    "city": "Mumbai",
+    "stage": "Growth",
+    "website": "https://www.browserstack.com",
+    "source": "Official company website",
+    "why": "Developer infrastructure product with clear relevance to software quality workflows.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Developer tools",
+      "Testing",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "s09",
+    "name": "Darwinbox",
+    "sector": "HR tech",
+    "city": "Hyderabad",
+    "stage": "Growth",
+    "website": "https://darwinbox.com",
+    "source": "Official company website",
+    "why": "HR technology platform at the intersection of workflow automation and enterprise SaaS.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "HR tech",
+      "B2B",
+      "SaaS"
+    ]
+  },
+  {
+    "id": "s10",
+    "name": "Skyroot Aerospace",
+    "sector": "Aerospace",
+    "city": "Hyderabad",
+    "stage": "Growth",
+    "website": "https://www.skyroot.in",
+    "source": "Official company website",
+    "why": "Ambitious engineering-led company where software supports complex systems.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Deep tech",
+      "Engineering",
+      "Aerospace"
+    ]
+  },
+  {
+    "id": "s11",
+    "name": "Ather Energy",
+    "sector": "EV",
+    "city": "Bengaluru",
+    "stage": "Public",
+    "website": "https://www.atherenergy.com",
+    "source": "Official company website",
+    "why": "Combines connected products, software and hardware in the mobility space.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "EV",
+      "Hardware",
+      "Technology"
+    ]
+  },
+  {
+    "id": "s12",
+    "name": "Urban Company",
+    "sector": "Consumer tech",
+    "city": "Gurugram",
+    "stage": "Public",
+    "website": "https://www.urbancompany.com",
+    "source": "Official company website",
+    "why": "Marketplace and operations technology with real-world service complexity.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Marketplace",
+      "Consumer",
+      "Operations"
+    ]
+  },
+  {
+    "id": "s13",
+    "name": "OfBusiness",
+    "sector": "B2B commerce",
+    "city": "Gurugram",
+    "stage": "Growth",
+    "website": "https://www.ofbusiness.com",
+    "source": "Official company website",
+    "why": "B2B commerce and financing workflows offer meaningful backend challenges.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "B2B",
+      "Fintech",
+      "Commerce"
+    ]
+  },
+  {
+    "id": "s14",
+    "name": "Physics Wallah",
+    "sector": "Edtech",
+    "city": "Noida",
+    "stage": "Public",
+    "website": "https://www.pw.live",
+    "source": "Official company website",
+    "why": "Large education platform with product, content and scale-related problems.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Edtech",
+      "Consumer",
+      "Technology"
+    ]
+  },
+  {
+    "id": "s15",
+    "name": "CRED",
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "website": "https://cred.club",
+    "source": "Official company website",
+    "why": "Consumer fintech product with a strong emphasis on experience and trust.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Fintech",
+      "Consumer",
+      "Product"
+    ]
+  },
+  {
+    "id": "s16",
+    "name": "Juspay",
+    "sector": "Fintech",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "website": "https://juspay.io",
+    "source": "Official company website",
+    "why": "Payment infrastructure and reliability are relevant to backend/API engineering.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Fintech",
+      "APIs",
+      "Developer tools"
+    ]
+  },
+  {
+    "id": "s17",
+    "name": "Porter",
+    "sector": "Logistics",
+    "city": "Bengaluru",
+    "stage": "Growth",
+    "website": "https://porter.in",
+    "source": "Official company website",
+    "why": "Technology-enabled logistics with complex matching and operational workflows.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "Logistics",
+      "Marketplace",
+      "Operations"
+    ]
+  },
+  {
+    "id": "s18",
+    "name": "Sarvam AI",
+    "sector": "AI",
+    "city": "Bengaluru",
+    "stage": "Early/Growth",
+    "website": "https://www.sarvam.ai",
+    "source": "Official company website",
+    "why": "India-focused AI company aligned with interest in practical AI products.",
+    "founder": "Founder team",
+    "contact": "Not publicly verified",
+    "email": "Not collected",
+    "emailStatus": "Research needed",
+    "tags": [
+      "AI",
+      "Deep tech",
+      "Developer tools"
+    ]
+  }
+]
